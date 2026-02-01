@@ -15,3 +15,39 @@
 1. Primera ola: colocation
 2. Segunda ola: virtualized data center
 3. Tercera ola: arquitectura basada en contenedores
+
+## [IaaS and PaaS](https://youtu.be/C7cb6kFhNmw)
+
+IaaS = Infrastructure as a Service
+
+PaaS = Platform as a Service
+
+### IaaS
+
+Offerings provide 
+
+- raw compute
+- storage
+- network capabilities
+  
+Organized virtually into resources that are similar to physical data centers.
+
+Compute Engine is an example of a Google Cloud IaaS service.
+
+### PaaS
+
+Offerings, in contrast, bind code to libraries that provide access to the infrastructure application needs. This allows more resources to be focused on application logic.
+
+App Engine is an example of a Google Cloud PaaS service.
+
+### Model
+
+    In the IaaS model, pay for the resources they allocate<br>
+    in the PaaS model, pay for the resources they use.
+
+As cloud computing has evolved, the momentum has shifted toward **managed infrastructure** and **managed services.**
+
+Serverless is yet another step in the evolution of cloud computing.
+    - Cloud Run
+    - Cloud Run functions
+
