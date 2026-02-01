@@ -51,3 +51,19 @@ Serverless is yet another step in the evolution of cloud computing.
     - Cloud Run
     - Cloud Run functions
 
+
+## [The Google Cloud network](https://youtu.be/DJGdIDTGTwI)
+
+Google Cloud corre en su propia red global, sobre la cual a invertido billones durante los años.
+
+**Latency** measures the time a packet of information takes to travel from its source to its destination.
+
+Locations -> Regions -> Zones
+
+**Regions** represent independent geographic areas and are composed of zones.
+
+A **zone** is an area where Google Cloud resources are deployed.
+
+You can run also resources in different regions.
+
+Some of Google Cloud’s services support placing resources in what we call a **multi-region**.
