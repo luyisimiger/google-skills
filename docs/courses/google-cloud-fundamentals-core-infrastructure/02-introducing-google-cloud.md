@@ -67,3 +67,15 @@ A **zone** is an area where Google Cloud resources are deployed.
 You can run also resources in different regions.
 
 Some of Google Cloud’s services support placing resources in what we call a **multi-region**.
+
+## [Environmental impact](https://youtu.be/yOoOz6umhz0)
+
+Altogether, existing data centers **use roughly 2% of the world’s electricity.**
+
+With this in mind, Google works to make their data centers run as efficiently as possible.
+
+_Google's data centers were the first to achieve **ISO 14001 certification**_, which is a standard that maps out a framework for an organization to enhance its environmental performance through improving resource efficiency and reducing waste.
+
+- founding decade, Google became the first major company to be **carbon neutral**.
+- second decade, we were the first company to achieve 100% **renewable energy**.
+- By 2030, we aim to be the first major company to operate **completely carbon free**.
