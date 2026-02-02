@@ -79,3 +79,14 @@ _Google's data centers were the first to achieve **ISO 14001 certification**_, w
 - founding decade, Google became the first major company to be **carbon neutral**.
 - second decade, we were the first company to achieve 100% **renewable energy**.
 - By 2030, we aim to be the first major company to operate **completely carbon free**.
+
+## [Security](https://youtu.be/BggWZl8qTzk)
+
+Google Infrastructure Security layers:
+
+- Hardware infrastructure layer
+- Service deployment layer
+- User Identity layer
+- Storage Services layer
+- Internet Communication layer
+- Operational Security layer
