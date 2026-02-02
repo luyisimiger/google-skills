@@ -98,3 +98,18 @@ Google publishes key elements of technology using open source licenses to create
 - **TensorFlow**, an open source software library for machine learning developed inside Google, is at the heart of a strong open source ecosystem.
 - **Kubernetes** and **Google Kubernetes Engine** give customers the ability to mix and match microservices running across different clouds
 - **Google Cloud Observability** lets customers monitor workloads across multiple cloud providers.
+
+## [Pricing and billing](https://youtu.be/PRRf8y-Y5Bo)
+
+Visit cloud.google.com/products/calculator to try it out.
+
+Google was the first major cloud provider to deliver **per-second billing** for its infrastructure-as-a-service compute offering, Compute Engine.
+
+Para evitar sobre costos, Google Cloud Ofrece:
+
+- Budgets
+- Alerts
+- Reports
+- Quotas
+  - Rate Quota, reset after specific time
+  - Allocation Quota, Governs number of resources
